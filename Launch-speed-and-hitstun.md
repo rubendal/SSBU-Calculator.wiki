@@ -12,4 +12,4 @@ These changes also affect various things on gameplay
 * Low KB moves (such as jabs and multi-hit moves) need to have less BKB/KBG/WBKB in order to connect properly in a combo due to increased launch speed, but this also causes lower hitstun which can remove options like jab cancels
 * High WBKB used for "linking" other hits (aka moves that kill at 0% with rage) should also have lower WBKB to make them work properly, this would also reduce their KO potential with rage even if it's unchanged
 * Stronger vertical launches/Weaker spike launches: Since you are launched faster you barely reach your maximum fall speed on the top reducing it's effect on surviving upper blast zone KO's, but with the reduction of frames using max fall speed spike distance launched is reduced
-* Teching reaction: Since you are launch faster you will reach stage collisions earlier than previous games
+* Teching reaction: Since you are launch faster you will reach stage collisions earlier than previous games, if buffering teching is still disabled during hitlag even with the larger tech window it would reduce the frame window of when you can tech
