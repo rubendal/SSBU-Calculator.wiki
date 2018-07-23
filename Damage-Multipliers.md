@@ -52,3 +52,11 @@ This multiplier only affects character hurtboxes and like damage dealt multiplie
 * Bowser Jr hurtbox damage multipliers
 * Deep Breathing damage reduction multiplier
 * 1v1 damage multiplier
+
+### Summary
+
+| Multiplier | Variables affected | KB change | Affects hitlag? | Affects shield damage/hitlag/stun? |
+| --- | --- | --- | --- | --- |
+| Base damage | Base damage and Damage | High | Yes | Yes |
+| Damage dealt | Damage | Low | Yes | Yes |
+| Damage taken | Damage | Low | Yes | No |
