@@ -31,16 +31,16 @@ This multiplier changes the hitbox base damage directly so both baseDamage and d
 #### Multipliers
 * Aura
 * Smash attack charge
+* Deep Breathing
 
 ### Damage dealt multiplier
 
-This multiplier only changes the damage dealt to opponents, it doesn't change base damage so it's only applied to the damage variable. It still affects hitlag, shield damage and shield stun
+This multiplier only changes the damage hitboxes deal to opponents, it doesn't change base damage so it's only applied to the damage variable. It still affects hitlag, shield damage and shield stun
 
-For knockback it doesn't affect it greatly as base damage multipliers, it can be seen as hitting the opponent at `current % - (baseDamage - (baseDamage * multiplier))`
+For knockback it doesn't affect it greatly as base damage multipliers, it can be seen as hitting the opponent at `current % - (baseDamage - (baseDamage * multipliers))`
 
 #### Multipliers
 * Speed, Buster and Smash Monado Arts
-* Deep Breathing
 * Short hop aerials
 
 ### Damage taken multiplier
@@ -50,4 +50,5 @@ This multiplier only affects character hurtboxes and like damage dealt multiplie
 #### Multipliers
 * Jump, Shield and Buster Monado Arts
 * Bowser Jr hurtbox damage multipliers
+* Deep Breathing damage reduction multiplier
 * 1v1 damage multiplier
