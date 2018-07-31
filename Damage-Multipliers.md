@@ -59,4 +59,4 @@ This multiplier only affects character hurtboxes and like damage dealt multiplie
 | --- | --- | --- | --- | --- |
 | Base damage | Base damage and Damage | High | Yes | Yes |
 | Damage dealt | Damage | Low | Yes | Yes |
-| Damage taken | Damage | Low | Yes | No |
+| Damage taken | Damage | Low | Yes (Doesn't affect attacker) | No |
