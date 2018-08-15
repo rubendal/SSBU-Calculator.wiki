@@ -23,7 +23,7 @@ KB * 0.035 * (KB / 80)
 
 ### Data
 
-At first tried to consider it as a linear formula Smash 4 formula but initial launch speed didn't match on some cases (specially high KB ones) and as posted earlier high KB seemed to use higher multipliers, as a result came with an quadratic formula
+At first tried to consider it as a linear formula Smash 4 formula but initial launch speed didn't match on some cases (specially high KB ones) and as [posted earlier high KB seemed to use higher multipliers](https://twitter.com/Ruben_dal/status/1027778141983571968), as a result came with an quadratic formula
 
 Then tried to get position of TransN bone using Smash 4 damage animations for reference and grid/launch distance display shown on the training mode footage from the direct for easier distance verification
 
