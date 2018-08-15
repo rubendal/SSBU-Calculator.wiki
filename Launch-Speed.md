@@ -5,15 +5,21 @@ This is based on a lot of observations and KB calculations on E3 demo and direct
 
 ### Smash 4 formula
 
-```KB * 0.03```
+```
+KB * 0.03
+```
 
 ### Smash Ultimate formula
 
-```KB * 0.035 * (KB / 80)```
+```
+KB * 0.035 * (KB / 80)
+```
 
 #### Simplified formula
 
-```(KB ^ 2) * 0.0004375```
+```
+(KB ^ 2) * 0.0004375
+```
 
 ### Data
 
@@ -25,7 +31,7 @@ Then tried to get position of TransN bone using Smash 4 damage animations for re
 
 [[img/lucario.png]]
 
-At first didn't use the 0.035 multiplier but some values higher like 0.04 and 0.045, however these caused some issues when using higher values on higher KB launches so based on Marth's Final Smash (which is 60% Damage, 120 BKB/120 KBG) decided to use the 0.035 multiplier
+At first didn't use the 0.035 multiplier but some values higher like 0.04 and 0.045, however these caused some issues when using higher values on higher KB launches so based on Marth's Final Smash which is 60% Damage (in this case 48% due to being meter nerfed), 120 BKB/120 KBG decided to use the 0.035 multiplier
 
 [[img/criticalhit.png]]
 
