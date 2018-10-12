@@ -1,6 +1,6 @@
 A lot of stuff depends on damage a hitbox does like are knockback, hitlag, shield damage and shield stun. And there are damage multipliers that change it, however not all of them work the same way.
 
-There are 3 kind of damage multipliers on Smash 4 and most likely on Smash Ultimate so this page will explain them and what they affect
+There are 3 kind of damage multipliers on Smash 4 and most likely on Smash Ultimate so this page will explain them and what they change
 
 
 ### Understanding the KB formula
@@ -22,11 +22,11 @@ damage = Damage dealt to the opponent
 percent + damage = Opponent's % after hit
 ```
 
-Damage multipliers focus on two variables baseDamage and damage, usually `damage = baseDamage` however some damage multipliers only affect damage and not baseDamage
+Damage multipliers focus on two variables baseDamage and damage, usually `damage = baseDamage` however some damage multipliers only change damage and not baseDamage
 
 ### Base damage multiplier
 
-This multiplier changes the hitbox base damage directly so both baseDamage and damage variables are affected by the multiplier, it affects KB greatly and affects hitlag, shield damage and shield stun
+This multiplier changes the hitbox base damage directly so both baseDamage and damage variables are multiplied, it changes KB greatly and affects hitlag, shield damage and shield stun
 
 #### Multipliers
 * Aura
@@ -35,9 +35,9 @@ This multiplier changes the hitbox base damage directly so both baseDamage and d
 
 ### Damage dealt multiplier
 
-This multiplier only changes the damage hitboxes deal to opponents, it doesn't change base damage so it's only applied to the damage variable. It still affects hitlag, shield damage and shield stun
+This multiplier only changes the damage hitboxes deal to opponents, it doesn't alter base damage so it's only applied to the damage variable. It still affects hitlag, shield damage and shield stun
 
-For knockback it doesn't affect it greatly as base damage multipliers, it can be seen as hitting the opponent at `current % - (baseDamage - (baseDamage * multipliers))`
+For knockback the change done by this multiplier isn't as drastic as base damage multipliers, it can be seen as hitting the opponent at `current % - (baseDamage - (baseDamage * multipliers))`
 
 #### Multipliers
 * Speed, Buster and Smash Monado Arts
@@ -45,7 +45,7 @@ For knockback it doesn't affect it greatly as base damage multipliers, it can be
 
 ### Damage taken multiplier
 
-This multiplier only affects character hurtboxes and like damage dealt multipliers it's only applied on the damage variable and affects KB the same way. However it doesn't affect shield calculations, so shield damage, shield hitlag and shield stun aren't affected
+This multiplier is applied on character hurtboxes and it only changes the damage variable. The change done to KB is the same as damage dealt multipliers. However it only changes character's hitlag received (attacker's hitlag is unchanged) and doesn't affect shield calculations, such as shield damage, shield hitlag and shield stun
 
 #### Multipliers
 * Jump, Shield and Buster Monado Arts
@@ -55,7 +55,7 @@ This multiplier only affects character hurtboxes and like damage dealt multiplie
 
 ### Summary
 
-| Multiplier | Variables affected | KB change | Affects hitlag? | Affects shield damage/hitlag/stun? |
+| Multiplier | Variables | KB change | Affects hitlag? | Affects shield damage/hitlag/stun? |
 | --- | --- | --- | --- | --- |
 | Base damage | Base damage and Damage | High | Yes | Yes |
 | Damage dealt | Damage | Low | Yes | Yes |
