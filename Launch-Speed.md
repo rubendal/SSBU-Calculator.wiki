@@ -9,7 +9,7 @@ This is based on a lot of observations and KB calculations on E3 demo and direct
 KB * 0.03
 ```
 
-### Smash Ultimate formula
+### Possible Smash Ultimate formula
 
 ```
 KB * 0.035 * (KB / 80)
