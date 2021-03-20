@@ -1,5 +1,3 @@
-# How to contribute
-
 Making this for all characters requires a lot of effort since only part of the data is on scripts and hitboxes are still linked to game animations instead of moves which players usually refer them to so having some help is really appreciated
 
 Character data is stored on individual Google Sheets documents which are read using it's API like if it were a relational database with each sheet as a table and organized to be stored on a single JSON file for the calculator (and any other app) can use
