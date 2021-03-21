@@ -28,6 +28,16 @@ This sheet contains move names and data that applies to all the move like FAF, l
 
 Moves can be splitted into multiple parts by putting the same Move identifier but changing the move name, this is usually done to separate multiple hits or specific actions like landing hitboxes, command inputs, aerial versions or specific hits
 
+Example: Ridley's Wing Blitz is a single move, but has multiple variations based on control stick input and has an additional landing hitbox for the downwards version so it should have the following move names
+
+```
+Wing Blitz (Forward)
+Wing Blitz (Back)
+Wing Blitz (Upwards)
+Wing Blitz (Downwards)
+Wing Blitz (Downwards, Landing)
+```
+
 ### Hitboxes, Grabs and Throws
 
 Hitbox, Grabboxes and Throw parameters are inserted here, the first column indicates the move name where it's used. Use the script and it's parameters to identify it.
