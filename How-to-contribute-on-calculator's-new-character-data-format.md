@@ -26,7 +26,7 @@ This sheet contains a table with 2 columns, **Move** and **Type**. This is done 
 
 This sheet contains move names and data that applies to all the move like FAF, landing lag, autocancel windows and flags like: Is it a projectile? Is the projectile attached to the character? Is it an item?
 
-Moves can be splitted into multiple parts by putting the same Move identifier but changing the move name, this is usually done to separate multiple hits or specific actions like landing hitboxes, command inputs, aerial versions or specific hits
+Moves can be splitted into multiple parts by putting the same Move identifier (first column of Move Types sheet) but changing the move name, this is usually done to separate multiple hits or specific actions like landing hitboxes, command inputs, aerial versions or specific hits
 
 Example: Ridley's Wing Blitz is a single move, but has multiple variations based on control stick input and has an additional landing hitbox for the downwards version so it should have the following move names
 
@@ -40,7 +40,7 @@ Wing Blitz (Downwards, Landing)
 
 ### Hitboxes, Grabs and Throws
 
-Hitbox, Grabboxes and Throw parameters are inserted here, the first column indicates the move name where it's used. Use the script and it's parameters to identify it.
+Hitbox, Grabboxes and Throw parameters are inserted here, the first column indicates the move name (from second column of Moves sheet) where it's used. Use the script and it's parameters to identify it.
 
 Data in these sheets is from the csv files (copy-pasted starting cell B2), most of them are scraped directly from scripts, however values like start and end frame are calculated and could be wrong which can be edited manually
 
